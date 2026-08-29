@@ -22,8 +22,8 @@ I direct and produce cinematic work made entirely with generative AI — no live
 
 - **AI Creator — Universal Music Türkiye (Modd)**
 - Founder of **CITRINE** — a channel for AI-native documentary
-- *Honorable Mention* — Student Video Contest 2026 (Boomerang)
-- *Official Selection* — Duemila30 (Boomerang)
+- *Honorable Mention* — Student Video Contest 2026 — **Boomerang** (dir. Yalda Khani), as editor
+- *Official Selection* — Duemila30 — **Boomerang** (dir. Yalda Khani), as editor
 
 ## Selected work
 

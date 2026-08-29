@@ -21,7 +21,6 @@ I direct and produce cinematic work made entirely with generative AI — no live
 ## Credits
 
 - **AI Creator — Universal Music Türkiye (Modd)**
-- **Suno Ambassador**
 - Founder of **CITRINE** — a channel for AI-native documentary
 - *Honorable Mention* — Student Video Contest 2026 (Boomerang)
 - *Official Selection* — Duemila30 (Boomerang)
